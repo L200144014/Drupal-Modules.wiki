@@ -1,0 +1,127 @@
+Welcome to the Drupal-Modules wiki!
+
+this is the modules used in making the bootstrap-drupal website:
+
+ADMIN_MENU
+
+Provides a theme-independent administration interface (aka. navigation, back-end). It's a helper for novice users coming from other CMS, a time-saver for site administrators, and useful for developers and site builders.
+Administrative links are displayed in a CSS/JS-based menu at the top on all pages of your site. It not only contains regular menu items — tasks and actions are also included, enabling fast access to any administrative resource your Drupal site provides.
+Showcase and Quality Assurance
+•	Test-drive in various themes on the demonstration site or watch a short demo reel or a installation tutorial video.
+Behaviour and Integration
+•	Works in all themes and all browsers.
+•	Exposes all administration links including all tabs/tasks and actions to provide direct access to any page.
+•	Extensible with add-on features by other modules. Devel integration is built-in.
+•	Themeable administration menu icon.
+•	(3.x only) Implements client-side caching to minimize server-side performance impact.
+•	(7.x-3.x only) Exposes links to individual configuration items (e.g., content types, menus, views, etc.) including their contextual links.
+
+ 
+COFFEE
+
+The Coffee module helps you to navigate through the Drupal admin faster, inspired by Mac apps Alfred and Spotlight.
+Ever wanted to navigate in the admin with your keyboard? Coffee is the solution. Just type alt+d to start Coffee and type ahead for the page you want to visit.
+How it works
+See Coffee in action on http://buildamodule.com/video/advanced-site-building-in-drupal-7-how-to-... or http://codekarate.com/daily-dose-of-drupal/drupal-7-coffee-module
+How to use it
+Toggle Coffee using the keyboard shortcut alt + D
+(alt + shift + D in Opera, alt + ctrl + D in Windows Internet Explorer). You can also use use the alternative alt + k.
+Type the first few characters of the task that you want to perform. Coffee will try to find the right result in as less characters as possible. For example, if you want to go the the Appearance admin page, type ap and just hit enter.
+If your query returns multiple results, you can use the arrow up/down keys to choose the result you were looking for.
+This will work for all admin pages. In addition to that, there is the :add command to quickly add content of a specific content type.
+ 
+CKEDITOR
+
+This module will allow Drupal to replace textarea fields with the CKEditor - a visual HTML editor, usually called a WYSIWYG editor. This HTML text editor brings many of the powerful WYSIWYG editing functions of known desktop editors like Word to the web. It's very fast and doesn't require any kind of installation on the client computer.
+What is CKEditor?
+CKEditor is the far superior successor of FCKeditor. The editor has been rebranded and completely rewritten. It is now much faster (the code has been optimized), loads faster (the number of files has been reduced, so the browser will perform less HTTP requests) and developers friendly.
+Useful links
+•	CKEditor demo page
+•	CKEditor SDK – CKEditor features explained with live examples
+•	CKEditor documentation
+•	List of selected CKEditor features
+Some features of the CKEditor module:
+•	ready to use plugins and buttons for <!--break-->and <!--pagebreak--> tags
+•	support for external file browsers, like CKFinder, IMCE
+•	CKEditor Link support for easily create links to Drupal internal paths
+•	CKEditor SWF support for enhance functionality of Flash embedding plugin
+•	Linkit support for internal linking to nodes, users, views and terms using an autocomplete field
+•	each user may have it's own configuration (choose skin, toolbar, language, default state of CKEditor, etc.)
+•	and much more!
+ 
+IMCE
+
+IMCE is an image/file uploader and browser that supports personal directories and quota.
+Features
+•	Basic file operations: upload, delete
+•	Image(jpg, png, gif) operations: resize, create thumbnails, preview
+•	Support for private file system
+•	Configurable limits for user roles: file size per upload, directory quota, file extensions, and image dimensions
+•	Personal or shared folders for users
+•	Permissions per directory
+•	Ftp-like directory navigation
+•	File sorting by name, size, dimensions, date
+•	Tabbed interface for file operations
+•	Keyboard shortcuts(up, down, insert(or enter), delete, home, end, ctrl+A, R(esize), T(humbnails), U(pload)).
+•	Built-in support for inline image/file insertion into textareas
+•	Multiple file selection(using ctrl or shift)
+•	Ajax file operations
+•	Themable layout using tpl files
+ 
+SPECIAL_MENU_ITEMS
+
+Special menu items is a Drupal module that provides placeholder and separator menu items.
+A placeholder is a menu item which is not a link. It is useful with dynamic drop down menus where we want to have a parent menu item which is not linking to a page but just acting as a parent grouping some menu items below it.
+A separator menu item is something like "-------" which is not linking anywhere but merely a mean to structure menus and "separate" menu items visually.
+Menu item container provide similar functionality.
+Shane Thomas made a video about special menu item.
+Features
+•	User can create a new menu item and place either "<nolink>" or "<separator>" to the Path field, without quotes.
+•	"<nolink>" item will be rendered similar to a normal menu link item but there will be no link just the title.
+•	You can change HTML tag used for menu item
+•	"<separator>" item will be rendered to an item which is no link and by default title will be "-------".
+•	Breadcrumb of "<nolink>" will be rendered same as "<nolink>" menu item.
+•	CSS class "nolink" is added to "nolink" menu item.
+•	CSS class "separator" is added to "separator" menu item.
+ 
+TOKENS
+Provides additional tokens not supported by core (most notably fields), as well as a UI for browsing tokens.
+ 
+MODULE_FILTER
+The modules list page can become quite big when dealing with a fairly large site or even just a dev site meant for testing new and various modules being considered. What this module aims to accomplish is the ability to quickly find the module you are looking for without having to rely on the browsers search feature which more times than not shows you the module name in the 'Required by' or 'Depends on' sections of the various modules or even some other location on the page like a menu item.
+When tabs is enabled via the Module Filter's settings page, a new module layout theme is implemented. This tab layout provides a tab for each package as well as a tab that will show every module alphabetically. The filter textfield is available on each tab but currently doesn't support autocomplete.
+ 
+DRAGGABLEVIEWS
+DraggableViews makes rows of a view "draggable" which means that they can be rearranged by Drag'n'Drop.
+Have you ever rearranged Blocks?, sorted Taxonomy terms? or reordered Menu items at the Drupal administration pages? All these pages use the tabledrag.js javascript that enables Drag'n Drop on HTML-tables.
+With DraggableViews you can apply this tabledrag.js to any Views-generated table.
+ 
+This module extends the entity API of Drupal core in order to provide a unified way to deal with entities and their properties. Additionally, it provides an entity CRUD controller, which helps simplifying the creation of new entity types.
+Requirements
+•	Drupal 7.2 or later; suggested Drupal >= 7.15
+Documentation
+You can find documentation in the handbooks. Also check the README and the provided API docs in entity.api.php.
+Overview
+For site-builders
+This is an API module, so it doesn't provide any end-user features. However, it provides some entity generic functionality to other modules that site-builders may leverage:
+•	A Views display plugin and field to render or link to any entity (by view-mode)
+•	A CTools content plugin to render any entity (by view-mode)
+•	It ships with the Entity tokens module which makes sure there are tokens for most entity properties and fields, i.e. it provides token replacements for all entity properties (or fields) that have no tokens and are known to the entity module (read about the entity property info API below).
+For developers
+•	The module provides API functions allowing modules to create, save, delete, view or to determine access for any entity, i.e. entity_create(), entity_save(), entity_delete(), entity_view() and entity_access().
+•	The entity API introduces a unique place for metadata about entity relationships and entity properties: hook_entity_property_info(). This information about entity properties contains the data type and callbacks for how to get and set the data of a property. Modules may rely on this information in order to support any entity property, e.g. Rulesand the Search API build upon that.
+•	Furthermore the module provides data wrappers that make use of the available information to provide a simple and unified access to entities and their properties. For usage examples have a look at the README or the provided tests.
+•	Beside that, the module helps you defining a new entity type. For that, it provides an entity controller, which implements full CRUD functionality for your entities. Optionally, entities may be created based on classes derived from the provided Entity class.
+•	The entity API cares about creating fieldable, optionally revisionable entities as well as exportable entities. Additionally it supports implementing bundle entities, i.e. bundle objects (like node types) for fieldable entities implemented as (exportable) entities, for which the appropriate field API callbacks get automatically invoked.
+•	For entity types implemented based upon the provided CRUD API the API is providing additional module integration too, i.e. Rules events are provided for all CRUD-related hooks, some basic entity property information for hook_entity_property_info() is provided and exportable entities are automatically integrated with the Features module.
+These module integrations are implemented in separate controller classes, which may be separately overridden or enabled/deactivated.
+•	Optionally, the entity API also helps providing an administrative interface for managing entities, e.g. the UI for managing profile types of Profile 2 is built with that.
+ 
+
+
+EQUALHEIGHTS
+
+This module implements a jQuery Equal Heights plugin that can equalize the height of the elements of the specified class.
+To use it, give the elements the same class, then go to the administration interface and add this class (separate multiple classes by a space). By default, it sets the height to the height of the tallest element but you can also specify minimum and maximum height.
+Important note: there're known issues with resizing text in blocks when the height stays the same after the resize. The best usage for this module is for the fixed width elements such as sidebars.
+
